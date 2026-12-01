@@ -15,6 +15,9 @@
 - `models/download.ps1` — PowerShell版DLスクリプト（Windows標準機能のみで動く）。
   **冒頭のモデルテーブルは checkpoints.yml の複製。yml を変えたら必ず ps1 も同期すること**
 - `models/checkpoints/` — DL先。gitignore済み（.gitkeepのみ管理）
+- `notes/` — 調査メモ置き場（モデル管理以外の話題も含む）。
+  「前に調べた〇〇」と言われたらまずここを見る
+  - `notes/titan-ui-animation.md` — 学マスのUI演出とQualiArtsの内製ツールTitan
 
 ## この環境の制約（重要・回避不可）
 
